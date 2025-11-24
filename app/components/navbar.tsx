@@ -96,6 +96,15 @@ export default function Navbar() {
                 <DropdownMenuItem asChild>
                   <Link href="/mcp-integration">MCP Integration</Link>
                 </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/ai-integration">AI & Intelligence</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/three-graphics">3D Graphics</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/technical-overview">Technical Details</Link>
+                </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
             
