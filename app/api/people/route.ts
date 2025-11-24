@@ -1,8 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { User } from '@/app/actions/schemas'
 import { searchUsers } from '@/app/actions/actions'
+import { auth } from '@/lib/auth'
 
 export async function GET(request: NextRequest) {
+  // Check authentication
+  const session = await auth()
+  if (!session) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+  }
+
   const searchParams = request.nextUrl.searchParams
   const query = searchParams.get('query')
 
